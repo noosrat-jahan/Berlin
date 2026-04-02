@@ -1,0 +1,69 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;300;400;600;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap');
+
+
+/* futura --> League Spartan
+Bergen Sans -- Open Sans */
+
+:root {
+    --font-league: 'League Spartan', sans-serif;
+    --font-open: 'Open Sans', sans-serif;
+}
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    max-width: 100%; /* FIX: avoid fixed width */
+    background-color: #000;
+    font-family: var(--font-league)
+}
+
+/* Hero section */
+.hero {
+    background-image: url('./images/HEADER.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 55.375rem;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 3rem 5rem 0;
+    font-family: var(--font-league);
+    display: flex ;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 15rem;
+    height: 4rem;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+}
+.menu > a {
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+header > button{
+    background-color: #F40220;
+    border-radius: 60px;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+
+}
