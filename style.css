@@ -1,69 +1,159 @@
 /* Import Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;300;400;600;700;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;300;400;600;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap");
 
 /* futura --> League Spartan
 Bergen Sans -- Open Sans */
 
 :root {
-    --font-league: 'League Spartan', sans-serif;
-    --font-open: 'Open Sans', sans-serif;
+  --font-league: "League Spartan", sans-serif;
+  --font-open: "Open Sans", sans-serif;
 }
 /* Reset */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 /* Body */
 body {
-    max-width: 100%; /* FIX: avoid fixed width */
-    background-color: #000;
-    font-family: var(--font-league)
+  max-width: 100%; /* FIX: avoid fixed width */
+  background-color: #000;
+  font-family: var(--font-league);
 }
 
 /* Hero section */
 .hero {
-    background-image: url('./images/HEADER.png');
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 55.375rem;
+  width: 100%;
+  background-image: url("./images/HEADER.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 46vw;
 }
 
 /* Header */
 header {
-    width: 100%;
-    padding: 3rem 5rem 0;
-    font-family: var(--font-league);
-    display: flex ;
-    align-items: center;
-    justify-content: space-between;
-}
-.logo{
-    width: 15rem;
-    height: 4rem;
+  width: 100%;
+  padding: clamp(1rem, 3vw, 3rem) clamp(1.5rem, 5vw, 5rem) 0;
+  font-family: var(--font-league);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
-.menu{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 5rem;
+.logo {
+  width: clamp(5rem, 12.4vw, 15rem);
+  /* max-width: 238px; */
+  height: auto;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
 }
 .menu > a {
-    color: #fff;
-    font-weight: 400;
-    text-decoration: none;
+  color: #fff;
+  font-weight: 400;
+  font-size: clamp(1rem, 1.4vw, 1.6rem);
+  text-decoration: none;
 }
 
-header > button{
-    background-color: #F40220;
-    border-radius: 60px;
-    color: white;
-    padding: 0.5rem 1.5rem;
-    cursor: pointer;
+.menubar {
+  display: none;
+}
 
+.menubar-container {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 1.5vw, 2rem);
+}
+
+header button {
+  background-color: #f40220;
+  border-radius: 60px;
+  color: white;
+  padding: clamp(0.35rem, 1.5vw, 1.5rem) clamp(1rem, 3vw, 3rem);
+  cursor: pointer;
+  border: none;
+}
+
+.section2-parent {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  
+}
+
+.text-container {
+  width: 50%;
+  padding: clamp(3rem, 0.26vw, 5rem) clamp(4rem, 0.36vw, 7rem);
+}
+
+.text-container h3 {
+  text-align: center;
+  font-size: 1.5rem;
+}
+.text-container h1 {
+  font-size: 9rem;
+  margin-top: 5.5rem;
+  margin-bottom: 7rem;
+}
+.text-container p {
+  font-size: 2.4rem;
+}
+
+.text-container span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #f40220;
+  border-radius: 100%;
+  margin-right: 7px;
+}
+
+.img-container {
+  background-color: #fff;
+  width: 50%;
+}
+
+.img-container > img {
+  width: 100%;
+  height: auto;
+}
+
+.section3-parent {
+  margin-top: -5px;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 7.5rem 7.5rem 0rem 0rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section3-parent h3 span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #0019FF;
+  border-radius: 100%;
+  margin-right: 7px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .menu {
+    display: none;
+  }
+  .menubar {
+    display: block;
+    color: #fff;
+    font-size: clamp(1rem, 2.5vw, 3rem);
+  }
 }
